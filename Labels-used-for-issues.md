@@ -37,18 +37,18 @@ If the issue is resolved without any resolution label, then it can be assumed th
 |Label|Description|
 |-----|-----------|
 |Duplicate|The issue already exists.|
-|Not Reproducible|The issue could not be produced.|
+|Not Reproducible|The issue could not be reproduced.|
 |Won't fit|The issue will not be fixed.|
 
 ## Areas
 
-Each issue is assigned to one of the following areas by our internal triage team. Only one area should be assigned per issue. If the issue crosses multiple boundaries, then separate issue should be created and tracked.
+Each issue is assigned to one of the following areas by our internal triage team. Only one area should be assigned per issue. If the issue crosses multiple boundaries, then a separate issue should be created and tracked.
 
 ![Areas](images/labels/Areas.png)
 
 ## Enhancements
 
-Certain issues are not bug but rather enhancements, in which case the enhancements labels are used.
+Certain issues are not bugs but rather enhancements, in which case the enhancements labels are used.
 
 ![Enhancements](images/labels/Enhancements.png)
 
@@ -60,18 +60,18 @@ Certain issues are not bug but rather enhancements, in which case the enhancemen
 
 ## Blocked
 
-Some times a progress is blocked due to waiting for another code change, or on customer feedback, or something that is not under the control of the assignee. The issue should contain explanation as to why it is blocked.
+Sometimes progress is blocked due to waiting for another code change, or on customer feedback, or something that is not under the control of the assignee. The issue should contain an explanation as to why it is blocked.
 
 [![Blocked](images/labels/Blocked.png)](https://github.com/Microsoft/fhir-server/labels/Blocked)
 
 ## Documentation
 
-Documentation is important part of the project and should be tracked as an issue just like bugs. This label should be applied on a separate issue that _tracks_ the documentation of a feature or a bug and should contain links to that issue.
+Documentation is an important part of the project and should be tracked as an issue just like bugs. This label should be applied on a separate issue that _tracks_ the documentation of a feature or a bug and should contain links to that issue.
 
 [![Documentation](images/labels/Documentation.png)](https://github.com/Microsoft/fhir-server/labels/Documentation)
 
 ## Up for grabs
 
-Help from the wonderful, amazing, and intelligent community is always appreciated. These issues requires minimum context and are well-suited for the new contributors.
+Help from the wonderful, amazing, and intelligent community is always appreciated. These issues require minimum context and are well-suited for the new contributors.
 
 [![Up for grabs](images/labels/UpForGrabs.png)](https://github.com/Microsoft/fhir-server/labels/Up-for-grabs)
