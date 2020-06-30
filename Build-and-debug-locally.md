@@ -1,5 +1,3 @@
-# Build and debug locally
-
 ## One-time steps
 * Install your favorite editor (VS 2019, VS Code)
 * Install the Cosmos DB Emulator: https://docs.microsoft.com/en-us/azure/cosmos-db/local-emulator
