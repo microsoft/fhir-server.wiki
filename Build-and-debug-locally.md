@@ -5,7 +5,7 @@
 * Install SQL Server Developer: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 * `git clone https://github.com/Microsoft/fhir-server`
 * Install .Net core SDK version as listed in the global.json file (fhir-server/global.json)
-https://dotnet.microsoft.com/download/dotnet-core/3.1
+https://dotnet.microsoft.com/download/dotnet-core/
 
 ## Build
 * The solution should now build without errors
@@ -21,7 +21,7 @@ https://dotnet.microsoft.com/download/dotnet-core/3.1
 # Ramping up
 Our service is built on ASP .NET Core. In case you are not already familiar with the framework, the following resource(s) might be a good place to start.
 
-* Microsoft docs - https://docs.microsoft.com/en-us/aspnet/core/fundamentals/?view=aspnetcore-3.1&tabs=windows
+* Microsoft docs - https://docs.microsoft.com/en-us/aspnet/core/fundamentals/
 * Pluralsight
 * To get some understanding of how a customer might use our product, you can take a look at the following repo - https://github.com/Microsoft/fhir-server-samples
 * Similarly, you can take a look at the official documentation for our product - https://docs.microsoft.com/en-us/azure/healthcare-apis/
