@@ -16,12 +16,12 @@ https://dotnet.microsoft.com/download/dotnet-core/
 * This will launch a web browser 
   * If you get a timeout error with respect to initializing the DocumentClient (which is used to talk to the Cosmos DB instance) make sure Cosmos DB emulator is running and you are able to access it normally. If it still does not work, create an actual Cosmos DB instance on Azure and update the Host and Key properties in appsettings.json file
 * If the web page shows a HTTP 401 error, that is expected. As long as you are able to hit the metadata endpoint (https://localhost:44348/metadata) it means that the server is running.
-* If you would like to debug locally without the need to fetch an auth token, you can disable the "FhirServer:Security:Enabled" setting in the "appSettings.json" file.
+* (Optional) If you would like to debug locally without the need to fetch an auth token, you can disable the "FhirServer:Security:Enabled" setting in the "appSettings.json" file.
+* From here we recommend looking at the example FHIR HTTP Requests in the [docs/rest](https://github.com/microsoft/fhir-server/tree/main/docs/rest) folder such as the [SearchExamples](https://github.com/microsoft/fhir-server/blob/main/docs/rest/SearchExamples.http).
  
 # Ramping up
 Our service is built on ASP .NET Core. In case you are not already familiar with the framework, the following resource(s) might be a good place to start.
 
+* The official documentation for our product - https://docs.microsoft.com/en-us/azure/healthcare-apis/
 * Microsoft docs - https://docs.microsoft.com/en-us/aspnet/core/fundamentals/
 * Pluralsight
-* To get some understanding of how a customer might use our product, you can take a look at the following repo - https://github.com/Microsoft/fhir-server-samples
-* Similarly, you can take a look at the official documentation for our product - https://docs.microsoft.com/en-us/azure/healthcare-apis/
