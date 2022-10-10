@@ -6,5 +6,4 @@ For more information see the [README.md](https://github.com/microsoft/fhir-serve
 ## Getting Started
 
 * [[Build and debug locally|Build and debug locally]]
-* [[Common build and pipeline issues|Common build and pipeline issues]]
 
