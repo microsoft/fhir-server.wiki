@@ -4,7 +4,7 @@
 * Install the Azure Storage Emulator: https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator
 * Install SQL Server Developer: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 * `git clone https://github.com/Microsoft/fhir-server`
-* Install .Net core SDK version as listed in the global.json file (fhir-server/global.json)
+* Install .Net core SDK version as listed in the global.json file (`fhir-server/global.json`, and backwards compat version `fhir-server/build/dotnet6-compat/global.json`)
 https://dotnet.microsoft.com/en-us/download/dotnet
 
 ## Build
