@@ -1,10 +1,10 @@
 ## One-time steps
-* Install your favorite editor (VS 2019, VS Code)
-* Install the Cosmos DB Emulator: https://docs.microsoft.com/en-us/azure/cosmos-db/local-emulator
-* Install the Azurite Storage Emulator: https://learn.microsoft.com/azure/storage/common/storage-use-azurite (also included with Visual Studio: https://learn.microsoft.com/azure/storage/common/storage-use-azurite?tabs=visual-studio#azurite-executable-file-location)
-* Install SQL Server Developer: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
-* `git clone https://github.com/Microsoft/fhir-server`
-* Install .Net core SDK version as listed in the global.json file (`fhir-server/global.json`, and backwards compat version `fhir-server/build/dotnet6-compat/global.json`)
+1. Install your favorite editor (VS 2019, VS Code)
+1. Install the Cosmos DB Emulator: https://docs.microsoft.com/en-us/azure/cosmos-db/local-emulator
+1. Install the Azurite Storage Emulator: https://learn.microsoft.com/azure/storage/common/storage-use-azurite (also included with Visual Studio: https://learn.microsoft.com/azure/storage/common/storage-use-azurite?tabs=visual-studio#azurite-executable-file-location)
+1. Install SQL Server Developer: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+1. `git clone https://github.com/Microsoft/fhir-server`
+1. Install .Net core SDK version as listed in the global.json file (`fhir-server/global.json`, and backwards compat version `fhir-server/build/dotnet6-compat/global.json`)
 https://dotnet.microsoft.com/en-us/download/dotnet
 
 ## Build
